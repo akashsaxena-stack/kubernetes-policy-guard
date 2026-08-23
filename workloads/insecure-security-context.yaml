@@ -1,0 +1,9 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: insecure-security-context
+  namespace: default
+spec:
+  containers:
+    - name: nginx
+      image: nginx:1.27
